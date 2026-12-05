@@ -1,0 +1,6 @@
+@C__LifeTimes_HostAddress = http://localhost:5262
+
+GET {{C__LifeTimes_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
